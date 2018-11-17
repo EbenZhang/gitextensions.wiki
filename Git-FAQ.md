@@ -6,11 +6,11 @@ Legend
  * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed
  * red: local branch, you very likely have some more commits during development
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/DistributedGit.png|alt=Distributed Git]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/DistributedGit.png|alt=Distributed Git]]
 
 * GitHub's Fork mode
 
-GitHub has a fork and pull request mode to encourage developers to contribute even when they don't have permission to commit the original repository. For example Alice forked `GitExtensions` on GitHub to her own GitHub account as `Alice/GitExtensions`, she may set `Alice/GitExtensions` as the `origin` and the official `GitExtensions/GitExtensions` as `upstream`. Since she doesn't have permission to push to the official repository, she will only push commits to her own `Alice/GitExtensions`, and then create a pull request from `Alice/GitExtensions` to `GitExtensions/GitExtensions` so that the owner can review to merge it.
+GitHub has a fork and pull request mode to encourage developers to contribute even when they don't have permission to commit to the original repository. For example Alice forked `GitExtensions` on GitHub to her own GitHub account as `Alice/GitExtensions`, she may set `Alice/GitExtensions` as the `origin` and the official `GitExtensions/GitExtensions` as `upstream`. Since she doesn't have permission to push to the official repository, she will only push commits to her own `Alice/GitExtensions`, and then create a pull request from `Alice/GitExtensions` to `GitExtensions/GitExtensions` so that the owner can review to merge it.
 
 If Alice wants some changes from Bob who also forked the repository, she can add Bob as another remote and fetch and merge Bob's change.
 
@@ -41,7 +41,7 @@ git branch <BranchName> [CommitOrRef]
 
 ### Create on top of remote branch instead of local
 
-Most of time you'd like to create your branch basing on the remote branch for example `origin/master`, instead of a local `master`. A local `master` branch is only needed when you want to push something directly to the remote `master`. If commits are meant to be merged through pull requests, you can delete it to avoid inadvert pushing to the remote master branch.
+Most of time you'd like to create your branch basing on the remote branch for example `origin/master`, instead of a local `master`. A local `master` branch is only needed when you want to push something directly to the remote `master`. If commits are meant to be merged through pull requests, you can delete it to avoid inadvertently push to the remote `master` branch.
 
 ### Fetch before creating
 
@@ -49,6 +49,9 @@ Most of time you'd like to fetch the remote branch first before creating your br
 
 ### Fetch & Create in one go
 
+In the left branch tree panel, find the remote branch, right click and select the menu `Fetch & Checkout` if you want to use the same name as the local branch name or `Fetch & Create Branch` if you want to name it differently.
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCheckout.png|alt=FetchAndCheckout.png]]
 
 # How to add only a portion of a file
 
