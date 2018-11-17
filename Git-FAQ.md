@@ -1,4 +1,5 @@
 ## How to understand that Git is distributed source control system
+Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Your first remote will, but not necessary, be named as origin by default, in fact, you can name it whatever you like.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/DistributedGit.png|alt=Distributed Git]]
 
