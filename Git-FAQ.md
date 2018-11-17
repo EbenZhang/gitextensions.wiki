@@ -1,0 +1,45 @@
+## What is the relationship between Git and GitExtensions
+GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI tools such as TortoiseGit, SourceTree, Gitkraken
+
+## What is the relationship between Git and GitHub
+GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage your source code history
+
+## How to create a new branch
+
+See https://git-extensions-documentation.readthedocs.io/en/latest/branches.html#create-branch
+
+![GitExtensionsCreateBranch](https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png)
+
+Commandline
+```
+git checkout -b <BranchName> [origin/<RemoteBranchName>]
+git checkout -b <BranchName> [CommitOrRef]
+git branch <BranchName> [CommitOrRef]
+```
+
+### Create on top of remote branch instead of local
+
+Most of time you'd like to create your branch basing on the remote branch for example `origin/master`, instead of a local `master`. A local `master` branch is only needed when you want to push something directly to the remote `master`. If commits are meant to be merged through pull requests, you can delete it to avoid inadvert pushing to the remote master branch.
+
+### Fetch before creating
+
+Most of time you'd like to fetch the remote branch first before creating your branch, because the `origin/master` on your PC might not be up to date as the branch on remote server.
+
+### Fetch & Create in one go
+
+
+# How to add only a portion of a file
+
+# How to write git commit message
+
+# What is rewriting history
+
+# How to amend the commit message of my last commit
+
+# How to compare commits or branches
+
+# How to squash last few commits
+
+# How to squash commits in middle
+
+# How to split one commit into multiple
