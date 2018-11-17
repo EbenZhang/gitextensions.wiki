@@ -4,9 +4,7 @@ GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI 
 # What is the relationship between Git and GitHub
 GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, where as git is a tool to manage your source code history
 
-# What is HEAD
-
-# How do I create a new branch
+# How to create a new branch
 
 See https://git-extensions-documentation.readthedocs.io/en/latest/branches.html#create-branch
 
@@ -22,5 +20,24 @@ git checkout -b <BranchName> [origin/<RemoteBranchName>]
 git checkout -b <BranchName> [CommitOrRef]
 git branch <BranchName> [CommitOrRef]
 ```
+
+# How to add only a portion of a file
+
+# How to write git commit message
+
+# What is rewriting history
+
+# How to amend the commit message of my last commit
+
+# How to compare commits or branches
+
+# How to squash last few commits
+
+# How to squash commits in middle
+
+# How to split one commit into multiple
+
+
+
 
 
