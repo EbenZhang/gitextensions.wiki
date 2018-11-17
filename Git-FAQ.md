@@ -51,7 +51,7 @@ Most of time you'd like to fetch the remote branch first before creating your br
 
 In the left branch tree panel, find the remote branch, right click and select the menu `Fetch & Checkout` if you want to use the same name as the local branch name or `Fetch & Create Branch` if you want to name it differently.
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCheckout.png|alt=FetchAndCheckout.png]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
 
 # How to add only a portion of a file
 
