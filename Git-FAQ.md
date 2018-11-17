@@ -1,6 +1,6 @@
 ## How to understand that Git is distributed source control system
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/img/DistributedGit.png|alt=Distributed Git]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/DistributedGit.png|alt=Distributed Git]]
 
 ## What is the relationship between Git and GitExtensions
 GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI tools such as TortoiseGit, SourceTree, Gitkraken
