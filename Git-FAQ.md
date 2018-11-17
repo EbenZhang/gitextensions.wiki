@@ -14,7 +14,7 @@ GitHub has a fork and pull request mode to encourage developers to contribute ev
 
 If Alice wants some changes from Bob who also forked the repository, she can add Bob as another remote and fetch and merge Bob's change.
 
-* When you have permission the original repository
+* When you have permission of the original repository
 
 You can push your branch and create pull request to the original repository directly without creating your fork.
 
