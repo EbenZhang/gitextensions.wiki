@@ -1,7 +1,7 @@
-# What is the relationship between Git and GitExtensions
+## What is the relationship between Git and GitExtensions
 GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI tools such as TortoiseGit, SourceTree, Gitkraken
 
-# What is the relationship between Git and GitHub
+## What is the relationship between Git and GitHub
 GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage your source code history
 
 ## How to create a new branch
