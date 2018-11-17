@@ -53,18 +53,26 @@ In the left branch tree panel, find the remote branch, right click and select th
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
 
-# How to add only a portion of a file
+## How to commit
 
-# How to write git commit message
+There are two steps to commit your changes. First, you decide which files/lines to be in the commit by staging them. Second, you give the commit a message to commit.
 
-# What is rewriting history
+![StageAndCommit](https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png)
 
-# How to amend the commit message of my last commit
+Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it can't because it's designed to work distributely).
 
-# How to compare commits or branches
+## How to add only a portion of a file
 
-# How to squash last few commits
+## How to write git commit message
 
-# How to squash commits in middle
+## What is rewriting history
 
-# How to split one commit into multiple
+## How to amend the commit message of my last commit
+
+## How to compare commits or branches
+
+## How to squash last few commits
+
+## How to squash commits in middle
+
+## How to split one commit into multiple
