@@ -1,16 +1,29 @@
 ## How to understand that Git is distributed source control system
-Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Your first remote will, but not necessary, be named as origin by default, in fact, you can name it whatever you like.
+
+Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Your first remote will be, but not necessarily, named as `origin` by default, in fact, you can name it whatever you like. 
 
 Legend
- * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer, this is why you need to fetch/pull from remote
- * red: local branch, you very likely have some more commits during development.
+ * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed
+ * red: local branch, you very likely have some more commits during development
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/DistributedGit.png|alt=Distributed Git]]
 
+* GitHub's Fork mode
+
+GitHub has a fork and pull request mode to encourage developers to contribute even when they don't have permission to commit the original repository. For example Alice forked `GitExtensions` on GitHub to her own GitHub account as `Alice/GitExtensions`, she may set `Alice/GitExtensions` as the `origin` and the official `GitExtensions/GitExtensions` as `upstream`. Since she doesn't have permission to push to the official repository, she will only push commits to her own `Alice/GitExtensions`, and then create a pull request from `Alice/GitExtensions` to `GitExtensions/GitExtensions` so that the owner can review to merge it.
+
+If Alice wants some changes from Bob who also forked the repository, she can add Bob as another remote and fetch and merge Bob's change.
+
+* When you have permission the original repository
+
+You can push your branch and create pull request to the original repository directly without creating your fork.
+
 ## What is the relationship between Git and GitExtensions
+
 GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI tools such as TortoiseGit, SourceTree, Gitkraken
 
 ## What is the relationship between Git and GitHub
+
 GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage your source code history
 
 ## How to create a new branch
