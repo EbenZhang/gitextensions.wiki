@@ -53,15 +53,50 @@ In the left branch tree panel, find the remote branch, right click and select th
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
 
-## How to commit
+## How to make a commit
 
 There are two steps to commit your changes. First, you decide which files/lines to be in the commit by staging them. Second, you give the commit a message to commit.
 
 ![StageAndCommit](https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png)
 
-Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it can't because it's designed to work distributely).
+Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it cannot as it is a distributed source control management system, it never knows or cares who is changing a file).
+
+### Logic commit
+
+A commit should be
+ * a wrapper for related changes. Fixing different issues should produce separate commits. Otherwise it's hard to review and to understand the intention when someone needs to change the code
+ * in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by this commit.
+
+In order to make logic commit, you should commit often whenever you can, otherwise it might be hard to split at the end when you finished all the changes. Moreover, committing often can help you get back the changes/commit after you accidentally reset your branch to somewhere or delete some new files.
+
+It's OK to have some Work In Progress commits before you publish them, but make sure you clean it up as soon as possible.
+
+### How to write a git commit message
+
+The commit message has two parts, the subject and the details separating by a empty line. The subject should describe WHAT was the intention of the commit and the details can explain more about the HOW and WHY. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
+
+One bad practice of writing commit subject is to decribe HOW the issue was fixed. Imagine that one day you are  troubleshooting or fixing a bug, to make sure you understand the code and won't break something, you most probably will dig into the commit history to figure out why the change was made, but disappointedly, it just says something like `Update SQL Script`, `Review comments fixed`, `Fix issue Jira#1234` (but the team has migrated to use GitHub issues from Jira).
+
+> One story goes that Beth wanted to cook a pot roast according to an award-winning pot roast recipe handed down in her husband's family. Her husband, Abdul, said that his mother had taught him to sprinkle it with salt and pepper, cut both ends off, put it in the pan, cover it, and cook it. Beth asked, "Why do you cut both ends off?" Adbul said, "I don't know. I've always done it that way. Let me ask my mother." He called her, and she said, "I don't know. I've always done it that way. Let me ask your grandmother." She called his grandmother, who said, "I don't know why you do it that way. I did it that way becuase it was too big to fit in my pan."  – Quoted from <<Code Complete 2nd edition>> Page 53
+
+#### Git Commit Message Template
+
+See examples at https://github.com/torvalds/linux/commits/master
+
+```
+WHAT was solved/implemented in this commit
+
+More details about the symptoms and the cause of the issue
+If you can found out, describe why the original change was made
+Describe the reason why this change was made
+If there is another alternative, describe why we didn't choose it
+```
+
+Basically, we focus on the WHAT and WHY parts instead of HOW the bug is fix since we can easily see you `Updated the SQL Script`.
 
 ## How to add only a portion of a file
+
+## How to checkout a branch into another folder
 
 ## How to write git commit message
 
