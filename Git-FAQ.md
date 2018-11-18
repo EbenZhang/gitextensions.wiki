@@ -96,9 +96,18 @@ Basically, we focus on the WHAT and WHY parts instead of HOW the bug is fix sinc
 
 ## How to add only a portion of a file
 
-## How to checkout a branch into another folder
+In the commit dialog, you do not have to commit all of the changes of a file. In the diff view on the right, you can select individual lines for your next commit, and press the [S] key or the Stage context menu item to add the lines to the staging area.
 
-## How to write git commit message
+You may want to turn the `ignore white space` options off which can be located at the dock bar on the right top of the diff view when the view is focused.
+
+Commandline:
+```
+git add -i
+# or
+git add --interactive
+```
+
+## How to checkout a branch into another folder
 
 ## What is rewriting history
 
