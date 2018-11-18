@@ -65,17 +65,17 @@ Note: Unlike other source control management systems, git optimisitically allows
 
 A commit should be
  * a wrapper for related changes. Fixing different issues should produce separate commits. Otherwise it's hard to review and to understand the intention when someone needs to change the code
- * in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by this commit.
+ * in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by the commit.
 
 In order to make logic commit, you should commit often whenever you can, otherwise it might be hard to split at the end when you finished all the changes. Moreover, committing often can help you get back the changes/commit after you accidentally reset your branch to somewhere or delete some new files.
 
-It's OK to have some Work In Progress commits before you publish them, but make sure you clean it up as soon as possible.
+It's OK to have some Work In Progress commits before you publish your branch, but make sure it's only for yourself and they are cleaned up before going public. 
 
 ### How to write a git commit message
 
-The commit message has two parts, the subject and the details separating by a empty line. The subject should describe WHAT was the intention of the commit and the details can explain more about the HOW and WHY. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
+The commit message has two parts, the subject and the details separating by a empty line. The subject should describe WHAT was the intention of the commit and the details can explain more about the WHY and HOW. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
 
-One bad practice of writing commit subject is to decribe HOW the issue was fixed. Imagine that one day you are  troubleshooting or fixing a bug, to make sure you understand the code and won't break something, you most probably will dig into the commit history to figure out why the change was made, but disappointedly, it just says something like `Update SQL Script`, `Review comments fixed`, `Fix issue Jira#1234` (but the team has migrated to use GitHub issues from Jira).
+One bad practice of writing commit subject is to decribe HOW the issue was fixed, despite the fact that the HOW part provides very little extra information than the code change itself that one can easily figure out. Imagine that one day you are troubleshooting or fixing a bug, to make sure you understand the code and won't break something, you most probably will dig into the commit history to figure out why the change was made, but disappointedly, it just says something like `Update SQL Script`, `Review comments fixed`, `Fix issue Jira#1234` (but the team has migrated to use GitHub issues from Jira).
 
 > One story goes that Beth wanted to cook a pot roast according to an award-winning pot roast recipe handed down in her husband's family. Her husband, Abdul, said that his mother had taught him to sprinkle it with salt and pepper, cut both ends off, put it in the pan, cover it, and cook it. Beth asked, "Why do you cut both ends off?" Adbul said, "I don't know. I've always done it that way. Let me ask my mother." He called her, and she said, "I don't know. I've always done it that way. Let me ask your grandmother." She called his grandmother, who said, "I don't know why you do it that way. I did it that way becuase it was too big to fit in my pan."  – Quoted from <<Code Complete 2nd edition>> Page 53
 
