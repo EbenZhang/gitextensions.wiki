@@ -38,7 +38,7 @@ git checkout -b <BranchName> [origin/<RemoteBranchName>]
 git checkout -b <BranchName> [CommitOrRef]
 
 git branch <BranchName> [CommitOrRef]
-<pre/>
+</pre>
 
 === Create on top of remote branch instead of local ===
 
