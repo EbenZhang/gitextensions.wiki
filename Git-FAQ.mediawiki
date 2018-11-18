@@ -32,9 +32,13 @@ See https://git-extensions-documentation.readthedocs.io/en/latest/branches.html#
 
 Commandline
 
-<pre>git checkout -b < &lt;BranchName&gt; [origin/&lt;RemoteBranchName&gt;]
-git checkout -b &lt;BranchName&gt; [CommitOrRef]
-git branch &lt;BranchName&gt; [CommitOrRef]</pre>
+<pre>
+git checkout -b <BranchName> [origin/<RemoteBranchName>]
+
+git checkout -b <BranchName> [CommitOrRef]
+
+git branch <BranchName> [CommitOrRef]
+<pre/>
 
 === Create on top of remote branch instead of local ===
 
