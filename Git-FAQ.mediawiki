@@ -28,7 +28,7 @@ GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (S
 
 See https://git-extensions-documentation.readthedocs.io/en/latest/branches.html#create-branch
 
-[[File:https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png|frame|none|alt=|caption GitExtensionsCreateBranch]]
+[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png|alt=GitExtensionsCreateBranch]]
 
 Commandline
 
