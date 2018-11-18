@@ -2,7 +2,9 @@
 
 Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Your first remote will be, but not necessarily, named as <code>origin</code> by default, in fact, you can name it whatever you like.
 
-Legend * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed * red: local branch, you very likely have some more commits during development
+Legend
+* green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed
+* red: local branch, you very likely have some more commits during development
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/DistributedGit.png|alt=Distributed Git]]
 
