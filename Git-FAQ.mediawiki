@@ -64,7 +64,10 @@ Note: Unlike other source control management systems, git optimisitically allows
 
 === Logic commit ===
 
-A commit should be * a wrapper for related changes. Fixing different issues should produce separate commits. Otherwise it's hard to review and to understand the intention when someone needs to change the code * in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by the commit.
+A commit should be 
+
+* a wrapper for related changes. Fixing different issues should produce separate commits. Otherwise it's hard to review and to understand the intention when someone needs to change the code
+* in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by the commit.
 
 In order to make logic commit, you should commit often whenever you can, otherwise it might be hard to split at the end when you finished all the changes. Moreover, committing often can help you get back the changes/commit after you accidentally reset your branch to somewhere or delete some new files.
 
