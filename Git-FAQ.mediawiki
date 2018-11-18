@@ -32,9 +32,10 @@ See https://git-extensions-documentation.readthedocs.io/en/latest/branches.html#
 
 Commandline
 
-<pre>git checkout -b &lt;BranchName&gt; [origin/&lt;RemoteBranchName&gt;]
+<pre>git checkout -b < &lt;BranchName&gt; [origin/&lt;RemoteBranchName&gt;]
 git checkout -b &lt;BranchName&gt; [CommitOrRef]
 git branch &lt;BranchName&gt; [CommitOrRef]</pre>
+
 === Create on top of remote branch instead of local ===
 
 Most of time you'd like to create your branch basing on the remote branch for example <code>origin/master</code>, instead of a local <code>master</code>. A local <code>master</code> branch is only needed when you want to push something directly to the remote <code>master</code>. If commits are meant to be merged through pull requests, you can delete it to avoid inadvertently push to the remote <code>master</code> branch.
