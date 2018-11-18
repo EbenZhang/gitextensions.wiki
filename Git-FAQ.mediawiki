@@ -53,7 +53,7 @@ In the left branch tree panel, find the remote branch, right click and select th
 
 There are two steps to commit your changes. First, you decide which files/lines to be in the commit by staging them. Second, you give the commit a message to commit.
 
-[[File:https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png|frame|none|alt=|caption StageAndCommit]]
+[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png|alt=StageAndCommit]]
 
 Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it cannot as it is a distributed source control management system, it never knows or cares who is changing a file).
 
