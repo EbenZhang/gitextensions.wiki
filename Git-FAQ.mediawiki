@@ -77,12 +77,18 @@ It's OK to have some Work In Progress commits before you publish your branch, bu
 
 === How to write a git commit message ===
 
-The commit message has two parts, the subject and the details separating by a empty line. The subject should describe WHAT was the intention of the commit and the details can explain more about the WHY and HOW. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
+The commit message has two parts, the summary and the details separating by a blank line. The summary should describe WHAT was the intention of the commit and the details can explain more about the WHY and HOW. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
 
-One bad practice of writing commit subject is to decribe HOW the issue was fixed, despite the fact that the HOW part provides very little extra information than the code change itself that one can easily figure out. Imagine that one day you are troubleshooting or fixing a bug, to make sure you understand the code and won't break something, you most probably will dig into the commit history to figure out why the change was made, but disappointedly, it just says something like <code>Update SQL Script</code>, <code>Review comments fixed</code>, <code>Fix issue Jira#1234</code> (but the team has migrated to use GitHub issues from Jira).
+When writing the commit message, we should focus on the WHAT and WHY, not the HOW. Here are some bad ones:
+
+* <code>Update SQL Script</code>: what was fixed?
+* <code>Change X from 3 to 2</code>: what was fixed? Why 3 didn't work?
+* <code>Review comments fixed</code>: this should only be used for trivial changes such as renaming a variable, fixing a typo. A separate commit is needed for any significant changes.
+* <code>Fix issue #1234</code>: oops, the issue is no longer there because the team migrated away from one issue management system to another.
 
 <blockquote>One story goes that Beth wanted to cook a pot roast according to an award-winning pot roast recipe handed down in her husband's family. Her husband, Abdul, said that his mother had taught him to sprinkle it with salt and pepper, cut both ends off, put it in the pan, cover it, and cook it. Beth asked, &quot;Why do you cut both ends off?&quot; Adbul said, &quot;I don't know. I've always done it that way. Let me ask my mother.&quot; He called her, and she said, &quot;I don't know. I've always done it that way. Let me ask your grandmother.&quot; She called his grandmother, who said, &quot;I don't know why you do it that way. I did it that way becuase it was too big to fit in my pan.&quot; – Quoted from &lt;&lt;Code Complete 2nd edition&gt;&gt; Page 53
 </blockquote>
+
 ==== Git Commit Message Template ====
 
 See examples at https://github.com/torvalds/linux/commits/master
