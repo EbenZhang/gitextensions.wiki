@@ -101,16 +101,17 @@ Commandline:
 <pre>git add -i
 # or
 git add --interactive</pre>
+
 == How to checkout a branch into another folder ==
 
-== What is rewriting history ==
+== Rewriting history ==
 
-== How to amend the commit message of my last commit ==
+=== How to amend the commit message of my last commit ===
 
-== How to compare commits or branches ==
+=== How to compare commits or branches ===
 
-== How to squash last few commits ==
+=== How to squash last few commits ===
 
-== How to squash commits in middle ==
+=== How to squash commits in middle ===
 
-== How to split one commit into multiple ==
+=== How to split one commit into multiple ===
