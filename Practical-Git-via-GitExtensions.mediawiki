@@ -130,7 +130,7 @@ However, rewriting history is the key to clean up your own branch that has not b
 
 See https://git-extensions-documentation.readthedocs.io/en/latest/modify_history.html#modify-the-last-commit
 
-Tick the Amend Commit checkbox, give it a new message and commit
+Tick the Amend Commit checkbox, give it a new message and commit without staging any changes.
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/amend_commit.png|alt=AmendCommit]]
 
 commandline:
@@ -140,9 +140,9 @@ git commit --amend
 
 === How to edit the last commit ===
 
-If you don't want all the changes, you can do a mix or soft reset to the second last commit and commit only the wanted changes again.
+If not all the changes should go into the commit, you can do a mix or soft reset to the second last commit and commit only the wanted changes again.
 
-If you want to add more changes, similar to how you amend the message of the last commit, you can stage the additional changes, then tick the Amend Commit checkbox and commit it.
+If more changes to be added to the commit, similar to how you amend the message of the last commit, you can stage the additional changes, then tick the Amend Commit checkbox and commit it.
 
 === How to squash last few commits ===
 
@@ -170,7 +170,6 @@ git config --global push.default nothing
 
 See https://git-scm.com/docs/git-config#git-config-pushdefault for other options
 
-
 === What is the difference between force-with-lease and force push ===
 
 Force with lease is a little bit safer than force as it checks if the remote branch on your PC is the same as the branch at the remote server, for example, the push of <code>awesome_branch</code> to GitHub (let's say you are using GitHub) will fail if your <code>origin/awesome_branch</code> is different to the <code>awesome_branch</code> on GitHub in case you didn't fetch the commits pushed by other developers.
@@ -182,3 +181,5 @@ Force with lease is a little bit safer than force as it checks if the remote bra
 == How to checkout a branch into another folder ==
 
 == Disable Auto Tracking Branch ==
+
+== Line Ending ==
