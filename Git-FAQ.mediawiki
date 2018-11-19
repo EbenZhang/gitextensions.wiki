@@ -151,6 +151,20 @@ If you've pushed your branch before, the server will reject your push after rewr
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/PushDialog.png|alt=PushDialog.png]]
 
+'''Important''':
+
+Before using the commandline version of force push such as <code>git push --force-with-lease</code> or <code>git push --force</code>, you should make sure the <code>push default</code> setting is not <code>match</code> which will push all your branches that matches the branches on the remote server.
+
+<pre>
+# to get the value from the global settings
+# assuming its global as you most likely won't configure it per project
+git config --global --get push.default
+# to set the value to nothing
+git config --global push.default nothing
+</pre>
+
+See https://git-scm.com/docs/git-config#git-config-pushdefault for other options
+
 
 === What is the difference between force-with-lease and force push ===
 
