@@ -8,6 +8,11 @@ Legend
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/DistributedGit.png|alt=Distributed Git]]
 
+In GitExtensions, the remote branches are often colored light green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the <code>master</code> branch you got from the remote <code>origin</code> 
+
+[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png|alt=Branch Colors]]
+
+
 * GitHub's Fork mode
 
 GitHub has a fork and pull request mode to encourage developers to contribute even when they don't have permission to commit to the original repository. For example Alice forked <code>GitExtensions</code> on GitHub to her own GitHub account as <code>Alice/GitExtensions</code>, she may set <code>Alice/GitExtensions</code> as the <code>origin</code> and the official <code>GitExtensions/GitExtensions</code> as <code>upstream</code>. Since she doesn't have permission to push to the official repository, she will only push commits to her own <code>Alice/GitExtensions</code>, and then create a pull request from <code>Alice/GitExtensions</code> to <code>GitExtensions/GitExtensions</code> so that the owner can review to merge it.
