@@ -62,7 +62,7 @@ There are two steps to commit your changes. First, you decide which files/lines 
 
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png|alt=StageAndCommit]]
 
-Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it cannot as it is a distributed source control management system, it never knows or cares who is changing a file).
+Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it is a distributed source control management system and therefore never knows or cares who is changing a file on another computer).
 
 === Logic commit ===
 
