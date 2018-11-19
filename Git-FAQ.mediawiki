@@ -109,7 +109,8 @@ You may want to turn the <code>ignore white space</code> options off which can b
 
 Commandline:
 
-<pre>git add -i
+<pre>
+git add -i
 # or
 git add --interactive
 </pre>
@@ -117,6 +118,14 @@ git add --interactive
 == Rewriting history ==
 
 === How to amend the commit message of my last commit ===
+See https://git-extensions-documentation.readthedocs.io/en/latest/modify_history.html#modify-the-last-commit
+
+[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/amend_commit.png|alt=AmendCommit]]
+
+commandline:
+<pre>
+git commit --amend
+</pre>
 
 === How to squash last few commits ===
 
