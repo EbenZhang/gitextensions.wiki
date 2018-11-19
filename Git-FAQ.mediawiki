@@ -118,14 +118,20 @@ git add --interactive
 == Rewriting history ==
 
 === How to amend the commit message of my last commit ===
+
 See https://git-extensions-documentation.readthedocs.io/en/latest/modify_history.html#modify-the-last-commit
 
+Tick the Amend Commit checkbox, give it a new message and commit
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/amend_commit.png|alt=AmendCommit]]
 
 commandline:
 <pre>
 git commit --amend
 </pre>
+
+=== How to edit the last commit ===
+
+You can do a mix or soft reset to the second last commit and commit again
 
 === How to squash last few commits ===
 
