@@ -8,7 +8,7 @@ Legend
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/DistributedGit.png|alt=Distributed Git]]
 
-In GitExtensions, the remote branches are often colored light green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the <code>master</code> branch you got from the remote <code>origin</code> 
+In GitExtensions, the remote branches are often colored green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the snapshot of the <code>master</code> branch you got from the remote <code>origin</code> 
 
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png|alt=Branch Colors]]
 
