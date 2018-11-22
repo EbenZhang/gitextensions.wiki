@@ -99,6 +99,12 @@ There are two steps to commit your changes. First, you decide which files/lines 
 
 Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it is a distributed source control management system and therefore never knows or cares who is changing a file on another computer).
 
+Command line:
+<pre>
+git add awesome_changes.txt # add the file to staging area
+git commit
+</pre>
+
 === Logic commit ===
 
 A commit should be 
@@ -135,7 +141,6 @@ More details about the symptoms and the cause of the issue
 If you can found out, describe why the original change was made
 Describe the reason why this change was made
 If there is another alternative, describe why we didn't choose it
-
 </pre>
 
 Basically, we focus on the WHAT and WHY instead of the HOW since we can easily figure out the SQL script was updated from the changes made.
@@ -165,7 +170,7 @@ However, rewriting history is the key to clean up your own branch that has not b
 See https://git-extensions-documentation.readthedocs.io/en/latest/modify_history.html#modify-the-last-commit
 
 Tick the Amend Commit checkbox, give it a new message and commit without staging any changes.
-[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/amend_commit.png|alt=AmendCommit]]
+[[https://git-extensions-documentation.readthedocs.io/en/latest/_images/amend_commit.png|alt=Amend Last Commit Message]]
 
 commandline:
 <pre>
@@ -174,11 +179,30 @@ git commit --amend
 
 === How to edit the last commit ===
 
-If not all the changes should go into the commit, you can do a mix or soft reset to the second last commit and commit only the wanted changes again.
+If not all the changes should go into the commit, you can do a <code>Mixed</code> reset to the previous commit and redo the commit with only the wanted changes.
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/ResetMenu.png|alt=Reset to previous commit]]
+
+commandline
+<pre>
+git reset HEAD~
+# add only the wanted file 
+# or use interactive add to add some portions of the file
+git add awesome_changes.txt 
+git commit
+</pre>
 
 If more changes to be added to the commit, similar to how you amend the message of the last commit, you can stage the additional changes, then tick the Amend Commit checkbox and commit it.
 
+Command line
+<pre>
+git add awesome_changes.txt
+git commit --amend
+</pre>
+
 === How to squash last few commits ===
+
+
 
 === How to squash commits in middle ===
 
