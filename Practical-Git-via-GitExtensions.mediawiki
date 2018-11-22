@@ -212,6 +212,8 @@ git rebase -i HEAD~3
 git rebase -i <TheParentCommitSHA>
 </pre>
 
+Note: there is also an Reword commit menu somewhere in GitExtensions but it is recommended that you use the interactive rebase to get yourself familar with what happened behind the scenes.
+
 === How to edit the last commit ===
 
 If not all the changes should go into the commit, we can do a <code>Mixed</code> reset to the previous commit and redo the commit with only the wanted changes.
@@ -282,7 +284,31 @@ Once finished it looks like below (I created a <code>before_rebase</code> branch
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/AfterSquash.png|alt=After Squash]]
 
+The <code>fixup</code> option: <code>fixup</code> is very similar to <code>squash</code> except that <code>fixup</code> uses the commit message of the first commit whereas <code>squash</code> requires a new commit message.
+
 === How to split one commit into multiple ===
+
+Let's say we want to split the <code>WIP: Fix blah blah</code> into multiple commits. We again right click the parent commit <code>my awesome changes</code> and start an interactive rebase.
+
+This time we change the <code>pick</code> to <code>e</code> or <code>edit</code>
+
+<pre>
+e d310b7c35 WIP: Fix blah blah
+pick f3ee84093 WIP: Continue Fix blah blah
+pick 07ec28ec2 Fix another stupid bug
+</pre>
+
+After saved and closed, the GitExtensions may stop at the Rebase Dialog (which is not very friendly), we can safely close it.
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/InMiddleOfRebaseDialog.png|alt=InMiddleOfRebaseDialog.png]]
+
+Then it goes back to the main revision grid looks like below, also notice the message at the bottom right <code>You are in middle of a rebase</code>:
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/BeforeEditCommit.png|alt=BeforeEditCommit.png]]
+
+Now we can do a <code>Mixed</code> reset to the parent commit <code>my awesome changes</code>, and commit as many commits as we want. Once finished, click the bottom right <code>You are in middle of a rebase</code> message and press the <code>Continue</code> button to continue the rebase.
+
+Note: there is also an Edit commit menu somewhere in GitExtensions but it is recommended that you use the interactive rebase to get yourself familar with it.
 
 === How to push after rewriting history ===
 
