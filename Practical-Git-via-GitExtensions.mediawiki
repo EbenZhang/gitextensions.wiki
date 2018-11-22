@@ -128,13 +128,17 @@ When writing the commit message, we should focus on the WHAT and WHY, not the HO
 
 See examples at https://github.com/torvalds/linux/commits/master
 
-<pre>WHAT was solved/implemented in this commit
+<pre>
+WHAT was solved/implemented in this commit
 
 More details about the symptoms and the cause of the issue
 If you can found out, describe why the original change was made
 Describe the reason why this change was made
-If there is another alternative, describe why we didn't choose it</pre>
-Basically, we focus on the WHAT and WHY parts instead of HOW the bug is fix since we can easily see you <code>Updated the SQL Script</code>.
+If there is another alternative, describe why we didn't choose it
+
+</pre>
+
+Basically, we focus on the WHAT and WHY instead of the HOW since we can easily figure out the SQL script was updated from the changes made.
 
 == How to add only a portion of a file ==
 
