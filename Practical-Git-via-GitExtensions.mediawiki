@@ -1,14 +1,14 @@
 == How to understand that Git is distributed source control system ==
 
-Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Your first remote will be, but not necessarily, named as <code>origin</code> by default, in fact, you can name it whatever you like.
+Let's say that Alice is the developer, she can pull changes/branches from multiple remotes such as GitHub, GitLab, and even another developer Bob. Our first remote will be, but not necessarily, named as <code>origin</code> by default, in fact, we can name it whatever we like.
 
 Legend
 * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed
-* red: local branch, you very likely have some more commits during development
+* red: local branch, we very likely have some more commits during development
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/DistributedGit.png|alt=Distributed Git]]
 
-In GitExtensions, the remote branches are often colored green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the snapshot of the <code>master</code> branch you got from the remote <code>origin</code> 
+In GitExtensions, the remote branches are often colored green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the snapshot of the <code>master</code> branch we got from the remote <code>origin</code> 
 
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/new_branch.png|alt=Branch Colors]]
 
@@ -19,9 +19,9 @@ GitHub has a fork and pull request mode to encourage developers to contribute ev
 
 If Alice wants some changes from Bob who also forked the repository, she can add Bob as another remote and fetch and merge Bob's change.
 
-* When you have permission of the original repository
+* When we have permission of the original repository
 
-You can push your branch and create pull request to the original repository directly without creating your fork.
+We can push our branch and create pull request to the original repository directly without creating a fork.
 
 == What is the relationship between Git and GitExtensions ==
 
@@ -29,22 +29,22 @@ GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI 
 
 == What is the relationship between Git and GitHub ==
 
-GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage your source code history
+GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage our source code history
 
 == Configurations ==
 
 Here are the bare minimal configurations, your GitExtensions might look different but similar.
-It's recommended to select the <code>Global for all repositories</code> so that you don't have to configure your repositories individually.
+It's recommended to select the <code>Global for all repositories</code> so that we don't have to configure our repositories individually.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/GitConfig.png|alt=Git Configurations]]
 
 * Username and email are straightforward.
-* Editor is mainly used for interactive rebase which we will discuss later. You can choose the <code>"C:\Program Files (x86)\GitExtensions\GitExtensions.exe" fileeditor</code> from the dropdown to use the GitExtensions' built-in editor or whatever you like except <code>notepad</code> (until the line ending issue is fixed by Microsoft).
-* Mergetool is mainly used when solving merge conflicts, make sure you choose one that supports 3-way merge such as BeyondCompare, KDiff, Meld. After put in the <code>Path to mergetool</code>, you can use the <code>Suggest</code> button to fill the <code>Mergetool command</code>
+* Editor is mainly used for interactive rebase which we will discuss later. We can choose the <code>"C:\Program Files (x86)\GitExtensions\GitExtensions.exe" fileeditor</code> from the dropdown to use the GitExtensions' built-in editor or whatever we like except <code>notepad</code> (until the line ending issue is fixed by Microsoft).
+* Mergetool is mainly used when solving merge conflicts, make sure you choose one that supports 3-way merge such as BeyondCompare, KDiff, Meld. After put in the <code>Path to mergetool</code>, we can use the <code>Suggest</code> button to fill the <code>Mergetool command</code>
 * Difftool is used to compare diff in your favourite external tool
 * Line ending: If you only develop on Windows you can choose the <code>Checkout Windows-style</code>, otherwise better to use the <code>as-is</code>
 
-For the difftool and mergetool, you could also modify the <code>~/.gitconfig</code> file to have something like below (for BeyondCompare3)
+For the difftool and mergetool, we could also modify the <code>~/.gitconfig</code> file to have something like below (for BeyondCompare3)
 
 <pre>
 [diff]
@@ -79,25 +79,25 @@ git branch <BranchName> [CommitOrRef]
 
 === Create on top of remote branch instead of local ===
 
-Most of time you'd like to create your branch basing on the remote branch for example <code>origin/master</code>, instead of a local <code>master</code>. A local <code>master</code> branch is only needed when you want to push something directly to the remote <code>master</code>. If commits are meant to be merged through pull requests, you can delete it to avoid inadvertently push to the remote <code>master</code> branch.
+Most of time we'd like to create our branch basing on the remote branch for example <code>origin/master</code>, instead of a local <code>master</code>. A local <code>master</code> branch is only needed when we want to push something directly to the remote <code>master</code>. If commits are meant to be merged through pull requests, we can delete it to avoid inadvertently push to the remote <code>master</code> branch.
 
 === Fetch before creating ===
 
-Most of time you'd like to fetch the remote branch first before creating your branch, because the <code>origin/master</code> on your PC might not be up to date as the branch on remote server.
+Most of time we'd like to fetch the remote branch first before creating branch, because the <code>origin/master</code> on our PC might not be up to date as the branch on remote server.
 
 === Fetch &amp; Create in one go ===
 
-In the left branch tree panel, find the remote branch, right click and select the menu <code>Fetch & Checkout</code> if you want to use the same name as the local branch name or <code>Fetch & Create Branch</code> if you want to name it differently.
+In the left branch tree panel, find the remote branch, right click and select the menu <code>Fetch & Checkout</code> if want to use the same name as the local branch name or <code>Fetch & Create Branch</code> if a different name needed.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
 
 == How to make a commit ==
 
-There are two steps to commit your changes. First, you decide which files/lines to be in the commit by staging them. Second, you give the commit a message to commit.
+There are two steps to commit our changes. First, we decide which files/lines to be in the commit by staging them. Second, we give the commit a message to commit.
 
 [[https://git-extensions-documentation.readthedocs.io/en/latest/_images/commit_dialog.png|alt=StageAndCommit]]
 
-Note: Unlike other source control management systems, git optimisitically allows you change files without locking it (it is a distributed source control management system and therefore never knows or cares who is changing a file on another computer).
+Note: Unlike other source control management systems, git optimisitically allows us change files without locking it (it is a distributed source control management system and therefore never knows or cares who is changing a file on another computer).
 
 Command line:
 <pre>
@@ -112,13 +112,13 @@ A commit should be
 * a wrapper for related changes. Fixing different issues should produce separate commits. Otherwise it's hard to review and to understand the intention when someone needs to change the code
 * in a buildable status as sometimes you or other developers may want to check the commit out (bisect) and build the application to make sure a defect was not introduced by the commit.
 
-In order to make logic commit, you should commit often whenever you can, otherwise it might be hard to split at the end when you finished all the changes. Moreover, committing often can help you get back the changes/commit after you accidentally reset your branch to somewhere or delete some new files.
+In order to make logic commit, we should commit often whenever we can, otherwise it might be hard to split at the end when we finished all the changes. Moreover, committing often can help us get back the changes/commit after an accidentally reset or deletion of some new files.
 
-It's OK to have some Work In Progress commits before you publish your branch, but make sure it's only for yourself and they are cleaned up before going public.
+It's OK to have some Work In Progress commits before we publish our branch, but make sure it's only for ourselves and they are cleaned up before going public.
 
 === How to write a git commit message ===
 
-The commit message has two parts, the summary and the details separating by a blank line. The summary should describe WHAT was the intention of the commit and the details can explain more about the WHY and HOW. GitHub shows the subject as the commit message and the details as three dots, which you can click to see the details.
+The commit message has two parts, the summary and the details separating by a blank line. The summary should describe WHAT was the intention of the commit and the details can explain more about the WHY and HOW. GitHub shows the subject as the commit message and the details as three dots, which we can click to see the details.
 
 When writing the commit message, we should focus on the WHAT and WHY, not the HOW. Here are some bad ones:
 
@@ -138,7 +138,7 @@ See examples at https://github.com/torvalds/linux/commits/master
 WHAT was solved/implemented in this commit
 
 More details about the symptoms and the cause of the issue
-If you can found out, describe why the original change was made
+If we can found out, describe why the original change was made
 Describe the reason why this change was made
 If there is another alternative, describe why we didn't choose it
 </pre>
@@ -147,7 +147,7 @@ Basically, we focus on the WHAT and WHY instead of the HOW since we can easily f
 
 == How to add only a portion of a file ==
 
-In the commit dialog, you do not have to commit all of the changes of a file. In the diff view on the right, you can select individual lines for your next commit, and press the [S] key or the Stage context menu item to add the lines to the staging area.
+In the commit dialog, we do not have to commit all of the changes of a file. In the diff view on the right, we can select individual lines for the next commit, and press the [S] key or the Stage context menu item to add the lines to the staging area.
 
 You may want to turn the <code>ignore white space</code> options off which can be located at the dock bar on the right top of the diff view when the view is focused.
 
@@ -161,9 +161,9 @@ git add --interactive
 
 == Rewriting history ==
 
-Changing the published commits is a bad practice as it will mess the history of other developers. Usually they will see both your old and new commits hence confused. Their old branches on top of your old commits will need to rebase on top of your new commits too.
+Changing the published commits is a bad practice as it will mess the history of other developers. Usually they will see both our old and new commits hence confused. Their old branches on top of the old commits will need to rebase on top of the new commits too.
 
-However, rewriting history is the key to clean up your own branch that has not been published. You can amend commits, reword commits, squash commits and even get rid of one of them.
+However, rewriting history is the key to clean up our own branch that has not been published. We can amend commits, reword commits, squash commits and even get rid of one of them.
 
 === How to amend the commit message of the last commit ===
 
@@ -177,9 +177,44 @@ commandline:
 git commit --amend
 </pre>
 
+=== How to reword commit message ===
+
+Interactive rebase needed to change the commit message for commits in middle like:
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/CommitsInMiddle.png|alt=Commits in Middle]]
+
+In this case, we right click the parent commit <code>my awesome changes</code> and select the interactive rebase menu.
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/RebaseInteractively.png|alt=Rebase Interactively]]
+
+Git then will popup the Editor with the content like below (the commits show in reverse order, the last is the most recent commit). 
+
+<pre>
+pick d310b7c35 WIP: Fix blah blah
+pick f3ee84093 WIP: Continue Fix blah blah
+pick 07ec28ec2 Fix another stupid bug
+</pre>
+
+We now change the <code>pick</code> to <code>r</code> or <code>reword</code> (Unfortunately, we can't change the commit message here directly) and save and close the Editor.
+
+<pre>
+r d310b7c35 WIP: Fix blah blah
+r f3ee84093 WIP: Continue Fix blah blah
+pick 07ec28ec2 Fix another stupid bug
+</pre>
+
+Git will popup the Editor again asking for the new commit message for the first commit. Now put the new message and close the Editor and do the same thing for the second commit.
+
+Commandline:
+<pre>
+git rebase -i HEAD~3 
+# or the parent commit SHA if it's hard to count
+git rebase -i <TheParentCommitSHA>
+</pre>
+
 === How to edit the last commit ===
 
-If not all the changes should go into the commit, you can do a <code>Mixed</code> reset to the previous commit and redo the commit with only the wanted changes.
+If not all the changes should go into the commit, we can do a <code>Mixed</code> reset to the previous commit and redo the commit with only the wanted changes.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/ResetMenu.png|alt=Reset to previous commit]]
 
@@ -192,7 +227,7 @@ git add awesome_changes.txt
 git commit
 </pre>
 
-If more changes to be added to the commit, similar to how you amend the message of the last commit, you can stage the additional changes, then tick the Amend Commit checkbox and commit it.
+If more changes to be added to the commit, similar to how we amend the message of the last commit, we can stage the additional changes, then tick the Amend Commit checkbox and commit it.
 
 Command line
 <pre>
@@ -202,15 +237,56 @@ git commit --amend
 
 === How to squash last few commits ===
 
+If just want to squash last few commits we can do a <code>Mixed</code> or <code>Soft</code> reset to their parent commit and recommit the changes.
 
+Note: with <code>Mixed</code> reset, we have to stage the files again, whereas <code>Soft</code> will keep the files in staging area.
+
+For example, in below image, we want to squash the last two commits <code>WIP: Continue Fix blah blah</code> and <code>WIP: Fix blahblah</code>. We can right click their parent commit <code>my awesome changes</code>, select the <code>Reset current branch to here</code>, then select the <code>Mixed:xxx</code> option.
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/SquashLastFewCommits.png|alt=Squash LastFew Commits]]
+
+Commmandline:
+<pre>
+git reset HEAD~2
+git add <the files> # or use git add -a to add all files to staging area
+git commit
+</pre>
 
 === How to squash commits in middle ===
+
+Similar to how we reword commits in middle. We start an interactive rebase, but this time instead of <code>reword</code>, we change the <code>pick</code> to <code>s</code> or <code>squash</code> for the second commit meaning squash the second up into the first commit.
+
+<pre>
+pick d310b7c35 WIP: Fix blah blah
+s f3ee84093 WIP: Continue Fix blah blah
+pick 07ec28ec2 Fix another stupid bug
+</pre>
+
+After saved and closed the Editor, Git then will popup the Editor asking for the new commit message of the squashed commits.
+
+<pre>
+# This is a combination of 2 commits.
+# This is the 1st commit message:
+
+WIP: Fix blah blah
+
+# This is the commit message #1:
+
+WIP: Continue Fix blah blah
+
+</pre>
+
+We now need to replace the <code>WIP: Fix blah blah</code> with a new commit message <code>Fix blahblah</code> and remove the <code>WIP: Continue Fix blah blah</code>. 
+
+Once finished it looks like below (I created a <code>before_rebase</code> branch so we can see it more clearly):
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/AfterSquash.png|alt=After Squash]]
 
 === How to split one commit into multiple ===
 
 === How to push after rewriting history ===
 
-If you've pushed your branch before, the server will reject your push after rewriting history. You will need to do a <code>--force-with-lease</code> push.
+If we've previously pushed the branch, the server will reject our push after rewriting history, which can be forced with <code>--force-with-lease</code>.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/PushDialog.png|alt=PushDialog.png]]
 
@@ -230,7 +306,7 @@ See https://git-scm.com/docs/git-config#git-config-pushdefault for other options
 
 === What is the difference between force-with-lease and force push ===
 
-Force with lease is a little bit safer than force as it checks if the remote branch on your PC is the same as the branch at the remote server, for example, the push of <code>awesome_branch</code> to GitHub (let's say you are using GitHub) will fail if your <code>origin/awesome_branch</code> is different to the <code>awesome_branch</code> on GitHub in case you didn't fetch the commits pushed by other developers.
+Force with lease is a little bit safer than force as it checks if the remote branch at local PC is the same as the branch at the remote server, for example, the push of <code>awesome_branch</code> to GitHub (let's say we are using GitHub) will fail if the local <code>origin/awesome_branch</code> at our side is different to the <code>awesome_branch</code> on GitHub (Someone else may have pushed something to the branch, but we haven't fetch the commits).
 
 == Lost and found ==
 
