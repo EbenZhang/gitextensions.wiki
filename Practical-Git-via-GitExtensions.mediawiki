@@ -38,11 +38,11 @@ It's recommended to select the <code>Global for all repositories</code> so that 
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/GitConfig.png|alt=Git Configurations]]
 
- * Username and email are straightforward.
- * Editor is mainly used for interactive rebase which we will discuss later. You can choose the <code>"C:\Program Files (x86)\GitExtensions\GitExtensions.exe" fileeditor</code> from the dropdown to use the GitExtensions' built-in editor or whatever you like except <code>notepad</code> (until the line ending issue is fixed by Microsoft).
- * Mergetool is mainly used when solving merge conflicts, make sure you choose one that supports 3-way merge such as BeyondCompare, KDiff, Meld. After put in the <code>Path to mergetool</code>, you can use the <code>Suggest</code> button to fill the <code>Mergetool command</code>
- * Difftool is used to compare diff in your favourite external tool
- * Line ending: If you only develop on Windows you can choose the <code>Checkout Windows-style</code>, otherwise better to use the <code>as-is</code>
+* Username and email are straightforward.
+* Editor is mainly used for interactive rebase which we will discuss later. You can choose the <code>"C:\Program Files (x86)\GitExtensions\GitExtensions.exe" fileeditor</code> from the dropdown to use the GitExtensions' built-in editor or whatever you like except <code>notepad</code> (until the line ending issue is fixed by Microsoft).
+* Mergetool is mainly used when solving merge conflicts, make sure you choose one that supports 3-way merge such as BeyondCompare, KDiff, Meld. After put in the <code>Path to mergetool</code>, you can use the <code>Suggest</code> button to fill the <code>Mergetool command</code>
+* Difftool is used to compare diff in your favourite external tool
+* Line ending: If you only develop on Windows you can choose the <code>Checkout Windows-style</code>, otherwise better to use the <code>as-is</code>
 
 For the difftool and mergetool, you could also modify the <code>~/.gitconfig</code> file to have something like below (for BeyondCompare3)
 
