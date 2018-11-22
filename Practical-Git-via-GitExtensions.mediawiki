@@ -6,7 +6,7 @@ Legend
 * green: local copy of a remote branch, not necessary has extactly the same commits as the branch on the remote computer and therefore fetch/pull from remote is needed
 * red: local branch, you very likely have some more commits during development
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/DistributedGit.png|alt=Distributed Git]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/DistributedGit.png|alt=Distributed Git]]
 
 In GitExtensions, the remote branches are often colored green as well as prefixed with the remote name, for example <code>origin/master</code> in below image is the snapshot of the <code>master</code> branch you got from the remote <code>origin</code> 
 
@@ -30,6 +30,32 @@ GitExtensions is the the GUI wrapper of Git. There are also a lot other Git GUI 
 == What is the relationship between Git and GitHub ==
 
 GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (SVN, ClearCase, SourceSafe...) as the revision control system, whereas git is a tool to manage your source code history
+
+== Configurations ==
+
+=== Diff and Merge Tool ===
+
+Setting up the diff and merge tool allows you compare a diff using external tool (such as KDiff and BeyondCompare), and solve merge conflicts using your favourite mergetool.
+
+You could also modify the <code>~/.gitconfig</code> file to have something like below (for BeyondCompare3)
+
+<pre>
+[diff]
+        guitool = beyondcompare3
+        tool = BeyondCompare3
+        indentHeuristic = true
+[merge]
+        tool = BeyondCompare3
+[mergetool "BeyondCompare3"]
+        path = C:/Program Files (x86)/Beyond Compare 3/bcomp.exe
+        cmd = \"C:/Program Files (x86)/Beyond Compare 3/bcomp.exe\" \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\"
+[difftool "beyondcompare3"]
+        path = C:/Program Files (x86)/Beyond Compare 3/bcomp.exe
+        cmd = \"C:/Program Files (x86)/Beyond Compare 3/bcomp.exe\" \"$LOCAL\" \"$REMOTE\"
+</pre>
+=== Editor ===
+
+=== Username and Email ===
 
 == How to create a new branch ==
 
@@ -59,7 +85,7 @@ Most of time you'd like to fetch the remote branch first before creating your br
 
 In the left branch tree panel, find the remote branch, right click and select the menu <code>Fetch & Checkout</code> if you want to use the same name as the local branch name or <code>Fetch & Create Branch</code> if you want to name it differently.
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/FetchAndCreate.png|alt=FetchAndCreate.png]]
 
 == How to make a commit ==
 
@@ -154,7 +180,7 @@ If more changes to be added to the commit, similar to how you amend the message 
 
 If you've pushed your branch before, the server will reject your push after rewriting history. You will need to do a <code>--force-with-lease</code> push.
 
-[[https://github.com/EbenZhang/gitextensions/blob/Beta/GitFaqImages/PushDialog.png|alt=PushDialog.png]]
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/PushDialog.png|alt=PushDialog.png]]
 
 '''Important''':
 
