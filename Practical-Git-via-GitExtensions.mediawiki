@@ -377,8 +377,28 @@ git diff <branchA>...</branchB> # compare to merge base.
 
 == How to checkout a branch into another folder ==
 
-With one single repository, branches can be checked out into separate folders.
+A git repository can support multiple working trees, allowing you to check out more than one branch at a time.
+
+The feature is accessible in GitExtensions: <code>Repository -> Worktrees -> Create worktree</code>
 
 == Disable Auto Tracking Branch ==
+
+With GitExtensions, when pushing a branch the target branch name is usually defaulted to be the same as the branch being pushed. But with tracking branch enabled, the target branch might be the old branch if it was renamed from another one and as a result we may push the changes to the old branch.
+
+Run the following command to disable Auto Tracking Branch:
+
+<pre>
+git config --global branch.autosetupmerge false
+</pre>
+
+and edit the file in you <code>.git/config</code> to remove the trackings.
+
+for example, deleting the <code>merge = refs/heads/master</code> for <code>awesome_branch</code> will stop the tracking.
+
+<pre>
+[branch "awesome_branch"]
+    remote = origin
+    merge = refs/heads/master
+</pre>
 
 == Line Ending ==
