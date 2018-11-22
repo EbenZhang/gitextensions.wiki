@@ -165,6 +165,8 @@ Changing the published commits is a bad practice as it will mess the history of 
 
 However, rewriting history is the key to clean up our own branch that has not been published. We can amend commits, reword commits, squash commits and even get rid of one of them.
 
+Tips: although you can get back your commits using <code>reflog</code>, creating a backup branch before rebasing can help you get back your original branch/commits in case anything wrong during rebase. Moreover, you can easily compare your rebased commits with the original ones. BTW, when creating the backup branch, you can untick the <code>Checkout after create</code> so as to stay on the original branch.
+
 === How to amend the commit message of the last commit ===
 
 See https://git-extensions-documentation.readthedocs.io/en/latest/modify_history.html#modify-the-last-commit
