@@ -338,9 +338,46 @@ Force with lease is a little bit safer than force as it checks if the remote bra
 
 == Lost and found ==
 
+Whenever the HEAD (the current commit) changes, git will create a reflog. We can get it as long as the changes were commited.
+
+To access the reflog, we go to the <code>Commands</code> menu and select the <code>Show reflog</code> menu item.
+
+In the form we can see where the HEAD used to point to. Sometimes it's hard to tell which is the one we want, unfortunately there is not preview of the commit but we can create branches for couple of the HEADs and then go back to the main revision grid. We can do a <code>Hard</code> to the commit once we find it.
+
+Commandline:
+<pre>
+git reflog -n # where n is the number of log items to show
+git reset --hard <TheCommitSHA>
+</pre>
+
 == How to compare commits or branches ==
 
+If the commit are close in the graph, we can select one and select another with CTRL key press. Then we can see the diff in the diff view.
+
+If they are far away, we can right click one commit/branch and select the <code>Compare</code> menu
+
+[[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/CompareBranchMenu.png|alt=CompareBranchMenu.png]]
+
+In the branch/commit compare form you can swap the BASE and the HEAD, or compare to merge base, or even select another commit to compare. Unfortunately it doesn't have a files filter right now.
+
+Commandline
+<pre>
+git diff <branchA>..</branchB>  # also works for commits
+git diff <branchA>...</branchB> # compare to merge base.
+</pre>
+
+=== Merge Base ===
+
+<pre>
+         o---o---o---o---o---o---o---B
+        /
+---o---merge base is here---o---o---o---A
+</pre>
+
+
 == How to checkout a branch into another folder ==
+
+With one single repository, branches can be checked out into separate folders.
 
 == Disable Auto Tracking Branch ==
 
