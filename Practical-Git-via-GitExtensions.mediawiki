@@ -33,7 +33,7 @@ GitHub (GitLab, BitBucket...) is a hosting service for projects that uses Git (S
 
 == Configurations ==
 
-Here are the bare minimal configurations, your GitExtensions might be look different but should be similar.
+Here are the bare minimal configurations, your GitExtensions might look different but similar.
 It's recommended to select the <code>Global for all repositories</code> so that you don't have to configure your repositories individually.
 
 [[https://github.com/EbenZhang/gitextensions/blob/Beta/PracticalGitImages/GitConfig.png|alt=Git Configurations]]
