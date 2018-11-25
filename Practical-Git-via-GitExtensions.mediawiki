@@ -1,1 +1,1 @@
-moved to https://nicologies.gitbook.io/awesome-programming-knowledge/git
+moved to https://gittutorial.gitbook.io/practical-git-via-gitextensions/
